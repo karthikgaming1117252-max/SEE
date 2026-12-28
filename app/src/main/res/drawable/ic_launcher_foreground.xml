@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer geometric eye aperture -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2E7DFF"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M22,54 C31,37 43,32 54,32 C65,32 77,37 86,54 C77,71 65,76 54,76 C43,76 31,71 22,54 Z" />
+    <!-- Inner iris ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#8A6CFF"
+        android:strokeWidth="3.5"
+        android:pathData="M54,41 A13,13 0 1,1 53.99,41 Z" />
+    <!-- Central pupil / focus point -->
+    <path
+        android:fillColor="#2E7DFF"
+        android:pathData="M54,48 A6,6 0 1,1 53.99,48 Z" />
+    <!-- Subtle specular highlight -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,49.5 A2,2 0 1,1 57.99,49.5 Z" />
+</vector>

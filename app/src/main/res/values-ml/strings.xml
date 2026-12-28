@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SEE</string>
+    <string name="app_tagline">ലോകത്തെ കാണൂ. എല്ലാം മനസ്സിലാക്കൂ.</string>
+    <string name="developer_credit">രൂപകൽപ്പനയും വികസനവും: KARTHIK.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">ഹോം</string>
+    <string name="nav_discover">കണ്ടെത്തുക</string>
+    <string name="nav_history">ചരിത്രം</string>
+    <string name="nav_settings">ക്രമീകരണങ്ങൾ</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">സുപ്രഭാതം</string>
+    <string name="home_greeting_afternoon">ശുഭ മധ്യാഹ്നം</string>
+    <string name="home_greeting_evening">ശുഭ സന്ധ്യ</string>
+    <string name="home_heading">കാണുന്നത് മനസ്സിലാക്കൂ.</string>
+    <string name="home_subheading">കൂടുതൽ അറിയാൻ നിങ്ങളുടെ ക്യാമറ ചൂണ്ടുകയോ ചിത്രം അപ്‌ലോഡ് ചെയ്യുകയോ ചെയ്യുക.</string>
+    <string name="home_scan_button">ക്യാമറ ഉപയോഗിച്ച് സ്കാൻ ചെയ്യുക</string>
+    <string name="home_scan_subtitle">ക്യാപ്‌ചർ അല്ലെങ്കിൽ ലൈവ് പ്രിവ്യൂ</string>
+    <string name="home_upload_button">ചിത്രം അപ്‌ലോഡ് ചെയ്യുക</string>
+    <string name="home_upload_subtitle">ഫോട്ടോ പിക്കർ</string>
+    <string name="home_quick_actions">വേഗത്തിലുള്ള പ്രവർത്തനങ്ങൾ</string>
+    <string name="home_action_ocr">ടെക്സ്റ്റ് വായിക്കുക</string>
+    <string name="home_action_tech">ടെക് ഡിറ്റക്ടീവ്</string>
+    <string name="home_action_nature">പ്രകൃതി കണ്ടെത്തൽ</string>
+    <string name="home_popular_categories">ജനപ്രിയ വിഭാഗങ്ങൾ</string>
+    <string name="home_recent_analyses">സമീപകാല വിശകലനങ്ങൾ</string>
+    <string name="home_view_all">എല്ലാം കാണുക</string>
+    <string name="home_no_recent">ഇതുവരെ വിശകലനങ്ങൾ ഇല്ല. ആരംഭിക്കാൻ സ്കാൻ ചെയ്യുക അല്ലെങ്കിൽ ചിത്രം അപ്‌ലോഡ് ചെയ്യുക.</string>
+    <string name="home_usage_title">സിസ്റ്റം നില</string>
+    <string name="home_usage_ai_ready">AI വിഷൻ: സജ്ജീകരിച്ചു</string>
+    <string name="home_usage_ai_unconfigured">AI വിഷൻ: സജ്ജീകരിച്ചിട്ടില്ല (ഓഫ്‌ലൈൻ OCR ലഭ്യമാണ്)</string>
+    <string name="home_usage_saved_count">%1$d സംരക്ഷിച്ച വിശകലനങ്ങൾ</string>
+
+    <!-- Categories -->
+    <string name="cat_everyday">നിത്യോപയോഗ വസ്തുക്കൾ</string>
+    <string name="cat_everyday_desc">വീട്ടുപകരണങ്ങളും നിത്യോപയോഗ സാധനങ്ങളും തിരിച്ചറിയുക.</string>
+    <string name="cat_tech">സാങ്കേതികവിദ്യ</string>
+    <string name="cat_tech_desc">കേബിളുകൾ, പോർട്ടുകൾ, അഡാപ്റ്ററുകൾ, ഇലക്ട്രോണിക് ഉപകരണങ്ങൾ പരിശോധിക്കുക.</string>
+    <string name="cat_nature">പ്രകൃതി</string>
+    <string name="cat_nature_desc">സസ്യങ്ങൾ, പൂക്കൾ, മരങ്ങൾ എന്നിവയെക്കുറിച്ച് അറിയുക.</string>
+    <string name="cat_animals">മൃഗങ്ങൾ</string>
+    <string name="cat_animals_desc">പക്ഷികൾ, പ്രാണികൾ, വളർത്തുമൃഗങ്ങൾ എന്നിവയെ തിരിച്ചറിയുക.</string>
+    <string name="cat_text">ടെക്സ്റ്റും രേഖകളും</string>
+    <string name="cat_text_desc">അച്ചടിച്ച വാചകം വായിക്കുക, പകർത്തുക, വിവർത്തനം ചെയ്യുക.</string>
+    <string name="cat_food">ഭക്ഷണം</string>
+    <string name="cat_food_desc">വിഭവങ്ങളും ചേരുവകളും ലേബലുകളും മനസ്സിലാക്കുക.</string>
+    <string name="cat_vehicles">വാഹനങ്ങൾ</string>
+    <string name="cat_vehicles_desc">കാറുകൾ, ബൈക്കുകൾ, വാഹന ഭാഗങ്ങൾ തിരിച്ചറിയുക.</string>
+    <string name="cat_architecture">വാസ്തുവിദ്യ</string>
+    <string name="cat_architecture_desc">കെട്ടിടങ്ങളുടെ ശൈലിയും ചരിത്രവും കണ്ടെത്തുക.</string>
+    <string name="cat_art">കലയും രൂപകൽപ്പനയും</string>
+    <string name="cat_art_desc">ചിത്രകലയും ഡിസൈനും മനസ്സിലാക്കുക.</string>
+    <string name="cat_education">വിദ്യാഭ്യാസം</string>
+    <string name="cat_education_desc">ഡയഗ്രമുകൾ, ചാർട്ടുകൾ, പഠന കുറിപ്പുകൾ വിശകലനം ചെയ്യുക.</string>
+
+    <!-- Discover -->
+    <string name="discover_title">കണ്ടെത്തുക</string>
+    <string name="discover_subtitle">സ്കാൻ ചെയ്യാനോ അപ്‌ലോഡ് ചെയ്യാനോ ഒരു വിഭാഗം തിരഞ്ഞെടുക്കുക.</string>
+
+    <!-- Camera -->
+    <string name="camera_title">SEE ക്യാമറ</string>
+    <string name="camera_mode_capture">ക്യാപ്‌ചർ &amp; വിശകലനം</string>
+    <string name="camera_mode_preview">ലൈവ് പ്രിവ്യൂ</string>
+    <string name="camera_capture_frame">ചിത്രം എടുക്കുക</string>
+    <string name="camera_switch">ക്യാമറ മാറ്റുക</string>
+    <string name="camera_torch">ഫ്ലാഷ് മാറ്റുക</string>
+    <string name="camera_gallery">ചിത്രം തിരഞ്ഞെടുക്കുക</string>
+    <string name="camera_permission_title">ക്യാമറ അനുമതി ആവശ്യമാണ്</string>
+    <string name="camera_permission_rationale">നിങ്ങൾ ഈ സ്ക്രീൻ തുറക്കുമ്പോൾ മാത്രം പ്രിവ്യൂ കാണിക്കാനും ചിത്രമെടുക്കാനുമാണ് SEE ക്യാമറ ഉപയോഗിക്കുന്നത്. പശ്ചാത്തലത്തിൽ ചിത്രങ്ങളെടുക്കില്ല.</string>
+    <string name="camera_permission_grant">ക്യാമറ അനുവദിക്കുക</string>
+    <string name="camera_permission_denied">ക്യാമറ അനുമതി നിരസിച്ചു. ഫോട്ടോ പിക്കർ വഴി ചിത്രങ്ങൾ അപ്‌ലോഡ് ചെയ്യാം അല്ലെങ്കിൽ ക്രമീകരണങ്ങളിൽ അനുമതി നൽകാം.</string>
+    <string name="camera_open_settings">ആപ്പ് ക്രമീകരണങ്ങൾ തുറക്കുക</string>
+    <string name="camera_unavailable">ഈ ഉപകരണത്തിൽ ക്യാമറ ലഭ്യമല്ല.</string>
+    <string name="camera_privacy_note">നിങ്ങൾ സ്ഥിരീകരിക്കുമ്പോൾ മാത്രമേ ചിത്രങ്ങൾ വിശകലനം ചെയ്യുകയുള്ളൂ.</string>
+
+    <!-- Analysis & Ask SEE -->
+    <string name="analysis_title">ദൃശ്യ വിശകലനം</string>
+    <string name="analysis_replace_image">മാറ്റുക</string>
+    <string name="analysis_remove_image">നീക്കം ചെയ്യുക</string>
+    <string name="analysis_run_ai">SEE ഉപയോഗിച്ച് വിശകലനം ചെയ്യുക</string>
+    <string name="analysis_extract_text">ടെക്സ്റ്റ് വായിക്കുക (ഓഫ്‌ലൈൻ)</string>
+    <string name="analysis_save_history">ചരിത്രത്തിൽ സംരക്ഷിച്ചു</string>
+    <string name="analysis_remote_notice">റിമോട്ട് AI വിശകലനം HTTPS വഴി നിങ്ങളുടെ കോൺഫിഗർ ചെയ്ത ദാതാവിലേക്ക് ചിത്രം അയയ്ക്കുന്നു.</string>
+    <string name="analysis_ai_unavailable_title">വിപുലമായ AI വിശകലനം ലഭ്യമല്ല</string>
+    <string name="analysis_ai_unavailable_desc">AI വിഷൻ API ഇതുവരെ സജ്ജീകരിച്ചിട്ടില്ല. ഓഫ്‌ലൈൻ ടെക്സ്റ്റ് തിരിച്ചറിയൽ (ML Kit) തുടർന്നും ലഭ്യമാണ്.</string>
+    <string name="analysis_configure_now">AI ദാതാവിനെ സജ്ജീകരിക്കുക</string>
+    <string name="analysis_ocr_title">തിരിച്ചറിഞ്ഞ വാചകം (ഓൺ-ഡിവൈസ് ML Kit)</string>
+    <string name="analysis_ocr_empty">ഈ ചിത്രത്തിൽ വായിക്കാവുന്ന വാചകം കണ്ടെത്തിയില്ല.</string>
+    <string name="analysis_ocr_limitation">ഓൺ-ഡിവൈസ് ML Kit ലാറ്റിൻ അക്ഷരങ്ങൾ (ഇംഗ്ലീഷ്) തിരിച്ചറിയുന്നു. മലയാളം വിവർത്തനത്തിന് AI മോഡൽ ആവശ്യമാണ്.</string>
+    <string name="analysis_copy">പകർത്തുക</string>
+    <string name="analysis_share">പങ്കിടുക</string>
+    <string name="analysis_copied">ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തി</string>
+    <string name="analysis_translate_ml">മലയാളത്തിലേക്ക് വിവർത്തനം ചെയ്യുക</string>
+    <string name="analysis_ask_title">SEE-യോട് ചോദിക്കുക</string>
+    <string name="analysis_ask_hint">ഈ ചിത്രത്തെക്കുറിച്ച് ഒരു ചോദ്യം ചോദിക്കുക…</string>
+    <string name="analysis_ask_send">അയയ്ക്കുക</string>
+    <string name="analysis_clear_chat">ചാറ്റ് മായ്ക്കുക</string>
+    <string name="analysis_retry">വീണ്ടും ശ്രമിക്കുക</string>
+    <string name="analysis_safety_nature">സുരക്ഷാ കുറിപ്പ്: ചിത്രം മാത്രം ആശ്രയിച്ച് അപരിചിതമായ സസ്യങ്ങളോ മൃഗങ്ങളോ സ്പർശിക്കരുത്. വിദഗ്ദ്ധ ഉപദേശം തേടുക.</string>
+    <string name="analysis_safety_tech">കുറിപ്പ്: കാഴ്ചയിലൂടെ മാത്രം ഇലക്ട്രിക്കൽ വോൾട്ടേജ് ഉറപ്പാക്കാനാകില്ല. ഉപയോഗിക്കുന്നതിന് മുമ്പ് ലേബലുകൾ പരിശോധിക്കുക.</string>
+
+    <!-- History -->
+    <string name="history_title">ചരിത്രം</string>
+    <string name="history_search_hint">വിശകലനങ്ങൾ തിരയുക…</string>
+    <string name="history_filter_all">എല്ലാം</string>
+    <string name="history_empty_title">സംരക്ഷിച്ച വിശകലനങ്ങൾ ഇല്ല</string>
+    <string name="history_empty_desc">നിങ്ങളുടെ വിശകലനങ്ങൾ ഇവിടെ സ്വകാര്യമായി സൂക്ഷിക്കപ്പെടും.</string>
+    <string name="history_clear_all">എല്ലാം മായ്ക്കുക</string>
+    <string name="history_clear_confirm_title">എല്ലാ ചരിത്രവും മായ്ക്കണോ?</string>
+    <string name="history_clear_confirm_desc">ഈ ഉപകരണത്തിലെ എല്ലാ സംരക്ഷിച്ച വിശകലനങ്ങളും ശാശ്വതമായി ഇല്ലാതാകും.</string>
+    <string name="history_delete">ഇല്ലാതാക്കുക</string>
+    <string name="cancel">റദ്ദാക്കുക</string>
+    <string name="confirm">സ്ഥിരീകരിക്കുക</string>
+
+    <!-- Settings -->
+    <string name="settings_title">ക്രമീകരണങ്ങൾ</string>
+    <string name="settings_appearance">രൂപം</string>
+    <string name="settings_theme">തീം</string>
+    <string name="settings_theme_dark">AMOLED ഡാർക്ക്</string>
+    <string name="settings_theme_light">ലൈറ്റ്</string>
+    <string name="settings_theme_system">സിസ്റ്റം</string>
+    <string name="settings_language">ഭാഷ</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_ml">മലയാളം (Malayalam)</string>
+    <string name="settings_ai_section">AI വിഷൻ ദാതാവ്</string>
+    <string name="settings_ai_status">നിലവിലെ സ്ഥിതി</string>
+    <string name="settings_ai_configured">സജ്ജീകരിച്ചു (%1$s)</string>
+    <string name="settings_ai_not_configured">സജ്ജീകരിച്ചിട്ടില്ല</string>
+    <string name="settings_ai_endpoint">HTTPS എൻഡ്പോയിന്റ് URL</string>
+    <string name="settings_ai_model">മോഡൽ നാമം</string>
+    <string name="settings_ai_mode">കണക്ഷൻ രീതി</string>
+    <string name="settings_ai_mode_proxy">ബാക്കെൻഡ് പ്രോക്സി (ശുപാർശ)</string>
+    <string name="settings_ai_mode_direct">OpenAI-Compatible HTTPS API</string>
+    <string name="settings_ai_api_key">സെഷൻ API ടോക്കൺ (ഓപ്ഷണൽ)</string>
+    <string name="settings_ai_save">സേവ് ചെയ്യുക</string>
+    <string name="settings_ai_clear">നീക്കം ചെയ്യുക</string>
+    <string name="settings_privacy_section">സ്വകാര്യതയും സുരക്ഷയും</string>
+    <string name="settings_privacy_save_history">പ്രാദേശിക ചരിത്രത്തിൽ സംരക്ഷിക്കുക</string>
+    <string name="settings_privacy_explain">എല്ലാ ചരിത്രവും ആപ്പിനുള്ളിൽ സ്വകാര്യമായി സൂക്ഷിക്കുന്നു. നിങ്ങളുടെ സമ്മതമില്ലാതെ ചിത്രങ്ങൾ അപ്‌ലോഡ് ചെയ്യില്ല.</string>
+    <string name="settings_permissions_camera">ക്യാമറ അനുമതി</string>
+    <string name="settings_granted">അനുവദിച്ചു</string>
+    <string name="settings_not_granted">അനുവദിച്ചിട്ടില്ല</string>
+    <string name="settings_about_section">SEE-യെ കുറിച്ച്</string>
+    <string name="settings_version">പതിപ്പ് %1$s</string>
+    <string name="settings_help_feedback">സഹായവും സജ്ജീകരണവും</string>
+
+    <!-- Errors -->
+    <string name="err_no_internet">ഇന്റർനെറ്റ് കണക്ഷൻ ഇല്ല. നെറ്റ്‌വർക്ക് പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="err_ai_unavailable">AI വിഷൻ സേവനം ലഭ്യമല്ല.</string>
+    <string name="err_invalid_config">തെറ്റായ AI കോൺഫിഗറേഷൻ. HTTPS URL ഉപയോഗിക്കുക.</string>
+    <string name="err_unsupported_image">പിന്തുണയ്ക്കാത്ത ചിത്ര ഫോർമാറ്റ്.</string>
+    <string name="err_image_too_large">ചിത്രം വളരെ വലുതാണ്.</string>
+    <string name="err_timeout">സമയം കഴിഞ്ഞു. വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="err_server">സെർവർ പിശക് (%1$d). വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="err_empty_image">ചിത്രം തിരഞ്ഞെടുത്തിട്ടില്ല.</string>
+    <string name="err_analysis_failed">വിശകലനം പരാജയപ്പെട്ടു. വീണ്ടും ശ്രമിക്കുക.</string>
+</resources>

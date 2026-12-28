@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SEE</string>
+    <string name="app_tagline">See the world. Understand everything.</string>
+    <string name="developer_credit">Designed and developed by KARTHIK.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Good morning</string>
+    <string name="home_greeting_afternoon">Good afternoon</string>
+    <string name="home_greeting_evening">Good evening</string>
+    <string name="home_heading">Understand what you see.</string>
+    <string name="home_subheading">Point your camera at anything or upload an image to discover more.</string>
+    <string name="home_scan_button">Scan with Camera</string>
+    <string name="home_scan_subtitle">Capture or live preview</string>
+    <string name="home_upload_button">Upload Image</string>
+    <string name="home_upload_subtitle">Photo Picker</string>
+    <string name="home_quick_actions">Quick Actions</string>
+    <string name="home_action_ocr">Read Text</string>
+    <string name="home_action_tech">Tech Detective</string>
+    <string name="home_action_nature">Nature Discovery</string>
+    <string name="home_popular_categories">Popular Categories</string>
+    <string name="home_recent_analyses">Recent Analyses</string>
+    <string name="home_view_all">View all</string>
+    <string name="home_no_recent">No analyses yet. Scan or upload an image to get started.</string>
+    <string name="home_usage_title">System Status</string>
+    <string name="home_usage_ai_ready">AI Vision: Configured</string>
+    <string name="home_usage_ai_unconfigured">AI Vision: Not configured (On-device OCR ready)</string>
+    <string name="home_usage_saved_count">%1$d saved analyses</string>
+
+    <!-- Categories -->
+    <string name="cat_everyday">Everyday Objects</string>
+    <string name="cat_everyday_desc">Identify household items, tools, and daily essentials.</string>
+    <string name="cat_tech">Technology</string>
+    <string name="cat_tech_desc">Inspect cables, ports, adapters, boards, and electronics.</string>
+    <string name="cat_nature">Nature</string>
+    <string name="cat_nature_desc">Explore plants, flowers, trees, and natural formations.</string>
+    <string name="cat_animals">Animals</string>
+    <string name="cat_animals_desc">Learn about birds, insects, pets, and wildlife.</string>
+    <string name="cat_text">Text &amp; Documents</string>
+    <string name="cat_text_desc">Extract, copy, share, and translate printed text.</string>
+    <string name="cat_food">Food</string>
+    <string name="cat_food_desc">Understand ingredients, dishes, and nutrition labels.</string>
+    <string name="cat_vehicles">Vehicles</string>
+    <string name="cat_vehicles_desc">Recognize cars, bikes, transit signs, and parts.</string>
+    <string name="cat_architecture">Architecture</string>
+    <string name="cat_architecture_desc">Discover building styles, landmarks, and structures.</string>
+    <string name="cat_art">Art &amp; Design</string>
+    <string name="cat_art_desc">Interpret paintings, typography, and visual design.</string>
+    <string name="cat_education">Education</string>
+    <string name="cat_education_desc">Break down diagrams, charts, formulas, and study notes.</string>
+
+    <!-- Discover -->
+    <string name="discover_title">Discover</string>
+    <string name="discover_subtitle">Choose a visual intelligence mode to start scanning or uploading.</string>
+
+    <!-- Camera -->
+    <string name="camera_title">SEE Camera</string>
+    <string name="camera_mode_capture">Capture &amp; Analyse</string>
+    <string name="camera_mode_preview">Live Preview</string>
+    <string name="camera_capture_frame">Capture Frame</string>
+    <string name="camera_switch">Switch camera</string>
+    <string name="camera_torch">Toggle flash</string>
+    <string name="camera_gallery">Pick image</string>
+    <string name="camera_permission_title">Camera Access Needed</string>
+    <string name="camera_permission_rationale">SEE uses your camera only when you open this screen to preview and capture images at your request. No background capture or automatic uploads ever happen.</string>
+    <string name="camera_permission_grant">Allow Camera</string>
+    <string name="camera_permission_denied">Camera permission was denied. You can still upload images using the Photo Picker or enable camera access in Android Settings.</string>
+    <string name="camera_open_settings">Open App Settings</string>
+    <string name="camera_unavailable">Camera is unavailable on this device or currently in use by another app.</string>
+    <string name="camera_privacy_note">Images are only analysed when you capture and confirm.</string>
+
+    <!-- Analysis & Ask SEE -->
+    <string name="analysis_title">Visual Analysis</string>
+    <string name="analysis_replace_image">Replace</string>
+    <string name="analysis_remove_image">Remove</string>
+    <string name="analysis_run_ai">Analyse with SEE</string>
+    <string name="analysis_extract_text">Read Text (On-Device)</string>
+    <string name="analysis_save_history">Saved to History</string>
+    <string name="analysis_remote_notice">Remote AI analysis sends an optimized copy of this image over HTTPS to your configured provider.</string>
+    <string name="analysis_ai_unavailable_title">Advanced AI Analysis Unavailable</string>
+    <string name="analysis_ai_unavailable_desc">No AI Vision API endpoint or proxy is configured yet. On-device Text Recognition (ML Kit) remains available offline, or you can configure an endpoint in Settings.</string>
+    <string name="analysis_configure_now">Configure AI Provider</string>
+    <string name="analysis_ocr_title">Recognised Text (On-Device ML Kit)</string>
+    <string name="analysis_ocr_empty">No readable text was detected in this image.</string>
+    <string name="analysis_ocr_limitation">On-device ML Kit recognises Latin-script text (English). Malayalam or complex scripts require a configured Vision AI model or translation service.</string>
+    <string name="analysis_copy">Copy</string>
+    <string name="analysis_share">Share</string>
+    <string name="analysis_copied">Copied to clipboard</string>
+    <string name="analysis_translate_ml">Translate to Malayalam</string>
+    <string name="analysis_ask_title">Ask SEE</string>
+    <string name="analysis_ask_hint">Ask a follow-up question about this image…</string>
+    <string name="analysis_ask_send">Send</string>
+    <string name="analysis_clear_chat">Clear chat</string>
+    <string name="analysis_retry">Retry</string>
+    <string name="analysis_safety_nature">Safety note: Do not consume or touch unfamiliar plants, fungi, or wildlife based solely on an image analysis. Consult a qualified expert.</string>
+    <string name="analysis_safety_tech">Note: Visual inspection cannot verify exact electrical ratings, voltage, or internal wiring. Check manufacturer markings before connecting.</string>
+
+    <!-- History -->
+    <string name="history_title">History</string>
+    <string name="history_search_hint">Search analyses…</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_empty_title">No saved analyses</string>
+    <string name="history_empty_desc">Your captured and uploaded visual analyses will appear here privately on your device.</string>
+    <string name="history_clear_all">Clear All</string>
+    <string name="history_clear_confirm_title">Clear all history?</string>
+    <string name="history_clear_confirm_desc">This permanently deletes all saved analyses and conversations from this device.</string>
+    <string name="history_delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_dark">AMOLED Dark</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_system">System Default</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_ml">മലയാളം (Malayalam)</string>
+    <string name="settings_ai_section">AI Vision Provider</string>
+    <string name="settings_ai_status">Provider Status</string>
+    <string name="settings_ai_configured">Configured (%1$s)</string>
+    <string name="settings_ai_not_configured">Not configured</string>
+    <string name="settings_ai_endpoint">HTTPS Endpoint URL</string>
+    <string name="settings_ai_model">Model Name</string>
+    <string name="settings_ai_mode">Connection Mode</string>
+    <string name="settings_ai_mode_proxy">Backend Proxy (Recommended)</string>
+    <string name="settings_ai_mode_direct">OpenAI-Compatible HTTPS API</string>
+    <string name="settings_ai_api_key">Session API Token (Optional, not persisted in APK)</string>
+    <string name="settings_ai_save">Save Configuration</string>
+    <string name="settings_ai_clear">Clear Configuration</string>
+    <string name="settings_privacy_section">Privacy &amp; Security</string>
+    <string name="settings_privacy_save_history">Save analyses to local history</string>
+    <string name="settings_privacy_explain">All history is stored privately inside app storage. Images are never uploaded without your explicit action.</string>
+    <string name="settings_permissions_camera">Camera Permission</string>
+    <string name="settings_granted">Granted</string>
+    <string name="settings_not_granted">Not granted</string>
+    <string name="settings_about_section">About SEE</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_help_feedback">Help &amp; Configuration Guide</string>
+
+    <!-- Errors -->
+    <string name="err_no_internet">No internet connection. Check your network and try again, or use on-device Text Recognition.</string>
+    <string name="err_ai_unavailable">AI Vision service is not configured or unreachable.</string>
+    <string name="err_invalid_config">Invalid AI provider configuration. Ensure the endpoint uses HTTPS.</string>
+    <string name="err_unsupported_image">Unsupported or unreadable image format.</string>
+    <string name="err_image_too_large">Image exceeds the maximum supported size even after optimization.</string>
+    <string name="err_timeout">The request timed out. Please try again.</string>
+    <string name="err_server">Server returned an error (%1$d). Please retry.</string>
+    <string name="err_empty_image">No image selected. Capture or pick an image first.</string>
+    <string name="err_analysis_failed">Analysis failed. Please retry.</string>
+</resources>
