@@ -80,9 +80,13 @@ object ImageProcessor {
                 val boundsOptions = BitmapFactory.Options().apply {
                     inJustDecodeBounds = true
                 }
-                resolver.openInputStream(uri)?.use { stream ->
+                val opened = resolver.openInputStream(uri)?.use { stream ->
                     BitmapFactory.decodeStream(stream, null, boundsOptions)
-                } ?: return@withContext ServiceOutcome.Failure(VisionError.EmptyImage)
+                    true
+                } ?: false
+                if (!opened) {
+                    return@withContext ServiceOutcome.Failure(VisionError.EmptyImage)
+                }
 
                 if (boundsOptions.outWidth <= 0 || boundsOptions.outHeight <= 0) {
                     return@withContext ServiceOutcome.Failure(VisionError.UnsupportedImage)

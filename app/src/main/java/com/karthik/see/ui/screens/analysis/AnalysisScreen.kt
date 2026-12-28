@@ -261,9 +261,10 @@ fun AnalysisScreen(
                             Button(
                                 onClick = onAnalyzeAi,
                                 enabled = !uiState.isAnalyzing,
+                                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
                                 modifier = Modifier
                                     .weight(1f)
-                                    .height(48.dp)
+                                    .height(54.dp)
                             ) {
                                 if (uiState.isAnalyzing) {
                                     CircularProgressIndicator(
@@ -279,15 +280,20 @@ fun AnalysisScreen(
                                     )
                                 }
                                 Spacer(modifier = Modifier.width(6.dp))
-                                Text(stringResource(R.string.analysis_run_ai))
+                                Text(
+                                    text = stringResource(R.string.analysis_run_ai),
+                                    style = MaterialTheme.typography.labelMedium,
+                                    maxLines = 2
+                                )
                             }
 
                             OutlinedButton(
                                 onClick = onRunOcr,
                                 enabled = !uiState.isRunningOcr,
+                                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
                                 modifier = Modifier
                                     .weight(1f)
-                                    .height(48.dp)
+                                    .height(54.dp)
                             ) {
                                 if (uiState.isRunningOcr) {
                                     CircularProgressIndicator(
@@ -302,7 +308,11 @@ fun AnalysisScreen(
                                     )
                                 }
                                 Spacer(modifier = Modifier.width(6.dp))
-                                Text(stringResource(R.string.analysis_extract_text))
+                                Text(
+                                    text = stringResource(R.string.analysis_extract_text),
+                                    style = MaterialTheme.typography.labelMedium,
+                                    maxLines = 2
+                                )
                             }
                         }
 
